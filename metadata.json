@@ -1,0 +1,6 @@
+{
+  "name": "Mindteens Edutech",
+  "description": "Gamified learning tracks, interactive coding quizzes, and mentor-verified task workflows for Mindteens Edutech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
